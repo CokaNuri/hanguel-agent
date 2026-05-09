@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"OMC_VERSION=\\\"\\\"\\nif [ -f \\\"${CLAUDE_CONFIG_DIR:-$HOME/.claude}/CLAUDE.md\\\" ]; then\\n  OMC_VERSION=$(grep -m1 'OMC:VERSION:' \\\"${CLAUDE_CONFIG_DIR:-$HOME/.claude}/CLAUDE.md\\\" 2>/dev/null |...",
+  "error": "Exit code 127\nC:/Users/82109/.claude/plugins/marketplaces/omc/scripts/setup-progress.sh: line 116: jq: command not found",
+  "timestamp": "2026-05-09T04:44:35.827Z",
+  "retry_count": 1
+}

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash \"C:/Users/82109/.claude/plugins/marketplaces/omc/scripts/setup-progress.sh\" resume)",
+      "Bash(bash \"C:/Users/82109/.claude/plugins/marketplaces/omc/scripts/setup-claude-md.sh\" global overwrite)",
+      "Bash(bash \"C:/Users/82109/.claude/plugins/marketplaces/omc/scripts/setup-progress.sh\" save 2 global)",
+      "Bash(node:*)",
+      "Bash(npm install:*)",
+      "Bash(bash \"C:/Users/82109/.claude/plugins/marketplaces/omc/scripts/setup-progress.sh\" save 6 global)",
+      "Bash(claude mcp:*)",
+      "Bash(gh api:*)",
+      "Bash(bash \"C:/Users/82109/.claude/plugins/marketplaces/omc/scripts/setup-progress.sh\" clear)"
+    ]
+  }
+}
